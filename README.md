@@ -15,8 +15,13 @@
 
 ## COMANDOS DE USO DO GIT
 
-- git init -> inicializa o gerenciamento do git no projeto
-- git status -> lista os estados dos arquivos
+- `git init` -> inicializa o gerenciamento do git no projeto
+- `git status` -> lista os estados dos arquivos
+- `git add` -> adiciona arquivos (ou tudo (git add .) no rastreio (estado A)
+- `git commit -m "texto aqui"` -> põe a legenda no conjunto de mudança para facilitar a rastreabilidade
+- `git push` -> envia para o repositorio (Github)
+- `git pull` -> pega as mudanças do repositorio (remoto) e traz para a sua maquina (local)
+- `git clone <link_do_repositorio>` -> clonar um projeto que você ainda não tem
 
 ### ESTADOS DO GIT:
 
