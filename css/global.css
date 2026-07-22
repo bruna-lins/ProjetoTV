@@ -1,0 +1,143 @@
+/* Arquivo com estilos compartilhados por todas as páginas do projeto. */
+
+* {
+  box-sizing: border-box; /* box-sizing controla como largura e altura são calculadas; 
+  com border-box, padding e borda entram no tamanho total do elemento */
+}
+
+body {
+  margin: 0; /* margin cria espaço externo; aqui foi zerada para remover a margem padrão do 
+  navegador e começar o layout do zero */
+  font-family:
+    Arial, Helvetica, sans-serif; /* font-family define a fonte do texto; é bom 
+  listar mais de uma opção como alternativa */
+  background: linear-gradient(
+    180deg,
+    #081120 0%,
+    #132238 100%
+  ); /* background define o 
+  fundo; além de cor sólida, também pode receber gradiente e imagem */
+  color: #f4f7fb; /* color muda a cor do texto */
+}
+
+nav {
+  background-color: rgba(
+    5,
+    12,
+    22,
+    0.92
+  ); /* background-color altera somente a cor de fundo */
+  padding: 18px 24px; /* padding cria espaço interno; px costuma funcionar bem em espaçamentos fixos e pequenos */
+  position: sticky; /* position controla o posicionamento; sticky faz o elemento grudar no topo durante a rolagem */
+  top: 0; /* top define a distância em relação ao topo quando position está ativo */
+  z-index: 10; /* z-index organiza a camada visual; números maiores ficam na frente */
+}
+
+nav ul {
+  list-style: none; /* list-style remove os marcadores padrão da lista */
+  padding: 0;
+  display: flex; /* display define como o elemento se comporta; flex coloca os itens lado a lado com 
+  mais facilidade */
+  gap: 14px; /* gap cria espaço entre itens em flex ou grid sem precisar usar margin em cada filho */
+  justify-content: center; /* justify-content alinha os itens no eixo principal do flex */
+  flex-wrap: wrap; /* flex-wrap permite que os itens quebrem para a linha de baixo em telas menores */
+}
+
+nav a {
+  color: #f4f7fb;
+  text-decoration: none; /* text-decoration remove ou adiciona efeitos como sublinhado */
+  padding: 10px 16px;
+  border-radius: 999px; /* border-radius arredonda os cantos; valores altos deixam o link com aparência de botão arredondado */
+  transition: 0.3s ease; /* transition suaviza mudanças visuais, como cor e fundo */
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+nav a:hover {
+  background-color: #ffb703;
+  color: #081120;
+}
+
+nav a.link-ativo {
+  background-color: #ffb703;
+  color: #081120;
+}
+
+header,
+main {
+  max-width: 72rem; /* max-width limita a largura máxima; rem é útil para medidas ligadas à leitura e 
+  proporção da interface */
+  margin: 0 auto; /* margin com auto centraliza blocos quando existe uma largura definida */
+}
+
+header {
+  padding: 56px 24px 24px;
+  text-align: center; /* text-align alinha o texto horizontalmente */
+}
+
+main {
+  display: grid; /* display com grid cria uma estrutura em linhas e colunas, muito útil para organizar blocos */
+  gap: 24px;
+  padding: 24px;
+}
+
+section {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12); /* border cria uma borda; a ordem é espessura, estilo e cor */
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18); /* box-shadow adiciona sombra para destacar caixas e blocos */
+}
+
+header h1 {
+  font-size: 3rem; /* font-size define o tamanho da fonte; rem costuma ser uma boa escolha para títulos */
+  margin-bottom: 16px; /* margin-bottom cria espaço só na parte de baixo */
+  color: #ffd166;
+}
+
+header p {
+  line-height: 1.6; /* line-height controla a altura entre as linhas do texto */
+  opacity: 0.92; /* opacity define o nível de transparência do elemento */
+}
+
+section h2 {
+  margin-top: 0; /* margin-top cria espaço apenas acima do elemento */
+  color: #ffd166;
+}
+
+table {
+  width: 100%; /* width define a largura; 100% faz a tabela ocupar toda a área disponível */
+  border-collapse: collapse; /* border-collapse junta as bordas da tabela para evitar linhas duplas */
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+th {
+  background-color: rgba(
+    255,
+    183,
+    3,
+    0.2
+  ); /* background-color já foi explicado acima */
+}
+
+td {
+  border-top: 1px solid rgba(255, 255, 255, 0.12); /* border-top cria borda apenas na parte de cima do elemento */
+}
+
+table a {
+  color: #ffd166;
+}
+
+table a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+}
