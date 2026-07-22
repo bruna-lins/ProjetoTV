@@ -9,8 +9,9 @@
 
 ## COMANDOS DE CONFIGURAÇÃO INICIAL DO GIT:
 
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
+`git config --global user.name "Your Name"`
+
+`git config --global user.email "you@example.com"`
 
 ## COMANDOS DE USO DO GIT
 
